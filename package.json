@@ -29,7 +29,7 @@
     "react": "^19.3.1",
     "react-csv": "^2.2.2",
     "react-dom": "^19.3.1",
-    "react-redux": "^9.3.2",
+    "react-redux": "^9.3.3",
     "react-router-dom": "^7.18.8",
     "redux": "^5.0.1",
     "redux-thunk": "^3.1.0",
@@ -76,8 +76,8 @@
     "jest-html-reporter": "^4.4.3",
     "redux-immutable-state-invariant": "^2.1.0",
     "typescript": "^6.0.3",
-    "webpack": "^5.114.2",
-    "webpack-cli": "^7.3.3",
+    "webpack": "^5.114.3",
+    "webpack-cli": "^7.3.4",
     "webpack-dev-server": "^6.4.1"
   }
 }
